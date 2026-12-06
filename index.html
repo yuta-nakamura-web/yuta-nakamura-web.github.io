@@ -14,39 +14,39 @@
 <section>
     <h2>作品</h2>
     <div class="works">
-        <figure>
+        <figure data-desc="秋の保湿コスメのセールバナー。ベージュ基調で季節感を出し、最大30%OFFのバッジで訴求。1200×628／Figma">
             <img src="images/work1.png" alt="韓国コスメのセールバナー">
             <figcaption>韓国コスメ「秋の保湿セール」バナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="日本酒ECの新酒フェア用SNSバナー。紺と金で高級感を出した。1080×1080／Figma">
             <img src="images/work2.png" alt="日本酒EC「秋の新酒フェア」バナー">
             <figcaption>日本酒EC「秋の新酒フェア」バナー（正方形）</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="ラーメン店の冬季キャンペーン。写真全面に黒のグラデーションを重ね、価格と期間を明示。1200×628／Figma">
             <img src="images/work3.png" alt="ラーメン店「冬の濃厚味噌、解禁。」バナー">
             <figcaption>ラーメン店「冬の濃厚味噌、解禁。」バナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="電子書籍ストアのファンタジーフェア。『5冊無料＆50%OFF』を大きく打ち出した。1200×628／Figma">
             <img src="images/work4.png" alt="電子書籍ストア「異世界工房フェア」バナー">
             <figcaption>電子書籍ストア「異世界工房フェア」バナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="自転車マンガの無料キャンペーン。斜めの赤と黄のラインで疾走感を表現。1200×628／Figma">
             <img src="images/work5.png" alt="電子書籍『疾風ギア』バナー">
             <figcaption>電子書籍『疾風ギア』バナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="和楽器バンドのCD発売バナー。桜のマークは回転コピーで自作。1200×628／Figma">
             <img src="images/work6.png" alt="暁ノ弦 CDリリースバナー">
             <figcaption>暁ノ弦 CDリリースバナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="ゲーミングPCのウィンターセール。旧価格に取り消し線を入れ、値下げ幅を強調。1200×628／Figma">
             <img src="images/work7.png" alt="ゲーミングPCウィンターセールバナー">
             <figcaption>ゲーミングPCウィンターセールバナー</figcaption>   
         </figure>
-        <figure>
+        <figure data-desc="携帯料金プランのバナー。料金の内訳表と注釈まで入れた実務仕様。1200×628／Figma">
             <img src="images/work8.png" alt="携帯プラン「クイーンプラン」バナー">
             <figcaption>携帯プラン「クイーンプラン」バナー</figcaption>   
         </figure>
-        <figure>
+        <figure class="lp" data-desc="バナーをヒーローに使ったLP。特徴カード・参加ステップ・CTAで構成。1440幅／Figma">
             <img src="images/work9.png" alt="「冬のポイポイ祭」 バナー">
             <figcaption>「冬のポイポイ祭」 バナー/figcaption>   
         </figure>
@@ -75,5 +75,14 @@
 <footer>
 <p>© 2026 Yuta Nakamura</p>
 </footer>
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <button id="modal-close">×</button>
+    <img id="modal-img" src="" alt="">
+    <h3 id="modal-title"></h3>
+    <p id="modal-desc"></p>
+  </div>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
