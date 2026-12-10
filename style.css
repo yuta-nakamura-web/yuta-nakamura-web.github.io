@@ -109,3 +109,9 @@ footer {
   border: none;
   cursor: pointer;
 }
+
+.note {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 1rem;
+}
